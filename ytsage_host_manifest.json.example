@@ -1,0 +1,9 @@
+{
+    "name": "com.anxercode.ytsage",
+    "description": "Native Messaging Host para la aplicación YTSage",
+    "path": "/home/anxercode/Escritorio/YTSage/ytsage_native_host.py",
+    "type": "stdio",
+    "allowed_origins": [
+        "chrome-extension://ID_DE_LA_EXTENSION_SE_COLOCARA_AQUI/"
+    ]
+}
